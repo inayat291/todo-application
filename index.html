@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>My Daily Tasks</h1>
+      <p class="subtitle">Organize and track your daily schedule (Static UI Preview)</p>
+    </header>
+
+    <main class="app-main">
+      <!-- Task Creation Form -->
+      <section class="card form-section" aria-label="Add new task">
+        <form class="task-form" action="#" method="post">
+          <div class="field field-title">
+            <label for="task-title">Task Title</label>
+            <input
+              id="task-title"
+              name="taskTitle"
+              type="text"
+              placeholder="e.g., Review MERN lecture notes"
+              required
+            />
+          </div>
+
+          <div class="field field-date">
+            <label for="due-date">Due Date</label>
+            <input id="due-date" name="dueDate" type="date" value="2027-01-02" />
+          </div>
+
+          <div class="field field-priority">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+
+          <div class="field field-action">
+            <button type="submit" class="btn btn-primary">Add Task</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Filters & Task List -->
+      <section class="card tasks-section" aria-label="Task list">
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Filter tasks">
+            <button type="button" class="filter-btn is-active">All</button>
+            <button type="button" class="filter-btn">Active</button>
+            <button type="button" class="filter-btn">Completed</button>
+          </div>
+          <span class="task-count">6 tasks (2 completed)</span>
+        </div>
+
+        <ul class="task-list">
+          <li class="task-item">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="task-title">Submit Hands-on Exercise No. 1 screenshots</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-high">High</span>
+              <time class="due-date" datetime="2027-01-02">Jan 02, 2027</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item is-completed">
+            <label class="task-main">
+              <input type="checkbox" checked />
+              <span class="task-title">Set up VS Code and Git CLI</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-medium">Medium</span>
+              <time class="due-date" datetime="2026-12-28">Dec 28, 2026</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="task-title">Draft MongoDB schema notes for next module</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-medium">Medium</span>
+              <time class="due-date" datetime="2027-01-04">Jan 04, 2027</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="task-title">Prepare Express REST API endpoint checklist</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-high">High</span>
+              <time class="due-date" datetime="2027-01-05">Jan 05, 2027</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item is-completed">
+            <label class="task-main">
+              <input type="checkbox" checked />
+              <span class="task-title">Read semantic HTML accessibility guidelines</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-low">Low</span>
+              <time class="due-date" datetime="2026-12-27">Dec 27, 2026</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="task-title">Organize UI color tokens for dark mode</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge priority-low">Low</span>
+              <time class="due-date" datetime="2027-01-08">Jan 08, 2027</time>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn btn-ghost">Edit</button>
+              <button type="button" class="btn btn-danger">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>My Daily Tasks &middot; DigiSkills 3.0 FSD404 Hands-on Exercise 1</p>
+    </footer>
+  </div>
+</body>
+</html>
